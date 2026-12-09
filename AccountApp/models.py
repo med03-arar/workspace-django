@@ -22,7 +22,7 @@ class Specialty(models.Model):
         verbose_name_plural = 'Specialties'
 
     def __str__(self):
-        return f"Appointment {self.id} - {self.patient.username} with Dr. {self.doctor.username} "
+        return self.name
 
 
 class Doctor(User):
